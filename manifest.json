@@ -1,0 +1,8 @@
+{
+    "name": "Arrows Default Field",
+    "package": "arrows_default_field",
+    "author": "vahagdanielian",
+    "version": "1.0.0",
+    "min_point_version": 50,
+    "homepage": "https://github.com/vahagdanielian/anki-arrows-default-field"
+}
